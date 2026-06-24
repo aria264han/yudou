@@ -1,0 +1,84 @@
+{
+    "outPath": "/workspaces/yudou/output/output.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "clips": [
+        {
+            "duration": 1,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/穿西装的中年女性坐在堆满.mp4",
+                    "resizeMode": "cover"
+                }
+            ]
+        },
+        {
+            "duration": 1,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/数据图表动画：箭头向上→.mp4",
+                    "resizeMode": "cover"
+                }
+            ]
+        },
+        {
+            "duration": 2,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/HR坐姿.mp4",
+                    "resizeMode": "cover"
+                }
+            ]
+        },
+        {
+            "duration": 2,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/两份offer并列：15.mp4",
+                    "resizeMode": "cover"
+                }
+            ]
+        },
+        {
+            "duration": 1,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/某餐饮品牌：服务员→领班.mp4",
+                    "resizeMode": "cover"
+                },
+                {
+                    "type": "image",
+                    "path": "/workspaces/yudou/chejian/huazi/huaziku/黄色文字框师傅炒什么你学什么.png",
+                    "position": "bottom",
+                    "width": 0.8
+                }
+            ]
+        },
+        {
+            "duration": 1,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/一个人在多个餐饮店面门前.mp4",
+                    "resizeMode": "cover"
+                }
+            ]
+        },
+        {
+            "duration": 4,
+            "layers": [
+                {
+                    "type": "video",
+                    "path": "/workspaces/yudou/chejian/sucai/sucaiku/品牌页+真实岗位卡片流+.mp4",
+                    "resizeMode": "cover"
+                }
+            ]
+        }
+    ]
+}
