@@ -3,7 +3,7 @@ import json
 import requests
 from deep_translator import GoogleTranslator # 🌟 引入翻译库
 
-PEXELS_API_KEY = "jliD8XIWLelZ5P7P7P5M5havIx8CRlVR79AMNm9q6PRXUqYA4JoYXBra"
+PEXELS_API_KEY = ""
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SUCAI_DIR = os.path.join(BASE_DIR, "chejian", "sucai")
 TASK_FILE = os.path.join(SUCAI_DIR, "sucai_tasks.json")
