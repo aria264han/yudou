@@ -2,7 +2,7 @@ import os
 import json
 import requests
 
-PIXABAY_API_KEY = "56417229-55003c9fa002a6e2a5b776728"
+PIXABAY_API_KEY = ""
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CHEJIAN_DIR = os.path.join(BASE_DIR, "chejian")
 
